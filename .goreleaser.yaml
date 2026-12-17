@@ -68,6 +68,8 @@ brews:
     homepage: https://github.com/rgeraskin/argocdf
     description: ArgoCD Diff Tool - show manifest diffs for ArgoCD apps affected by a PR
     license: MIT
+    test: |
+      system "#{bin}/argocdf", "version"
 
     # argocdf shells out to helm and kustomize to render manifests.
     dependencies:
